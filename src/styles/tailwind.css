@@ -1,0 +1,36 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Component layer: progressive enhancements + filter chips. */
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+@layer utilities {
+  .line-clamp-2 {
+    display: -webkit-box;
+    -webkit-line-clamp: 2;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+  }
+}
+
+@layer components {
+  .type-chip,
+  .feature-chip {
+    @apply cursor-pointer rounded-full border border-black/10 bg-white px-3.5 py-1.5 text-sm font-medium text-ink transition;
+  }
+  .type-chip:hover,
+  .feature-chip:hover {
+    @apply border-clay text-clay;
+  }
+  .type-chip.is-active {
+    @apply border-ink bg-ink text-white;
+  }
+  .feature-chip.is-active {
+    @apply border-clay bg-clay text-white;
+  }
+}

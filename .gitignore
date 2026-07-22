@@ -8,6 +8,9 @@ dist/
 build/
 .vite/
 
+# Generated Tailwind stylesheet (produced by `npm run build:css`)
+public/static/tailwind.css
+
 # Cloudflare / Wrangler
 .wrangler/
 .dev.vars
