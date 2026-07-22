@@ -11,6 +11,12 @@ build/
 # Generated Tailwind stylesheet (produced by `npm run build:css`)
 public/static/tailwind.css
 
+# Preview build intermediates (see preview/README.md); the deliverable
+# preview/whatahotel-homes.html is tracked.
+preview/landing.html
+preview/props.json
+preview/artifact.css
+
 # Cloudflare / Wrangler
 .wrangler/
 .dev.vars
